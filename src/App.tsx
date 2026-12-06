@@ -1432,10 +1432,10 @@ export function App() {
                       Phone
                     </p>
                     <p className="mt-2 font-semibold text-zinc-900">
-                      +91 8197935982
+                      +91 00000 00000
                     </p>
                     <p className="mt-1 text-[11px] text-zinc-500">
-                      Call or WhatsApp for quick queries.
+                      Replace with your business phone before publishing.
                     </p>
                   </div>
                   <div className="rounded-2xl border border-black/5 bg-white p-4 shadow-sm">
@@ -1443,7 +1443,9 @@ export function App() {
                       Email
                     </p>
                     <p className="mt-2 font-semibold text-zinc-900">
-                      hello@shubhamasthuevents.com
+                      <a href="mailto:sambramaevent@gmail.com" className="hover:text-[color:var(--maroon)]">
+                        sambramaevent@gmail.com
+                      </a>
                     </p>
                     <p className="mt-1 text-[11px] text-zinc-500">
                       Share brief, venues, dates & references.
@@ -1692,14 +1694,12 @@ export function App() {
       </footer>
 
       <a
-        href="https://wa.me/919000000000?text=Hi%20SAMBRAMA%2C%20I%27d%20like%20to%20plan%20a%20celebration."
-        target="_blank"
-        rel="noreferrer"
-        className="fixed bottom-24 right-4 z-40 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-4 py-2 text-xs font-semibold text-white shadow-lg shadow-black/40 transition hover:scale-105 sm:bottom-28"
-        aria-label="Chat on WhatsApp"
+        href="mailto:sambramaevent@gmail.com?subject=Event%20enquiry"
+        className="fixed bottom-24 right-4 z-40 inline-flex items-center gap-2 rounded-full bg-[color:var(--maroon)] px-4 py-2 text-xs font-semibold text-white shadow-lg shadow-black/40 transition hover:scale-105 hover:bg-[#5e172d] sm:bottom-28"
+        aria-label="Email SAMBRAMA"
       >
-        <span className="text-lg">💬</span>
-        <span className="hidden sm:inline">WhatsApp</span>
+        <span className="text-lg">✉</span>
+        <span className="hidden sm:inline">Email us</span>
       </a>
 
       {showBackToTop && (
