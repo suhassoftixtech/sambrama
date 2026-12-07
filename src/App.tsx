@@ -1672,7 +1672,9 @@ export function App() {
                 {["Instagram", "Facebook", "YouTube"].map((s) => (
                   <a
                     key={s}
-                    href="#"
+                    href={s === "Instagram" ? "https://www.instagram.com/sambrama_eventz/" : "#"}
+                    target={s === "Instagram" ? "_blank" : undefined}
+                    rel={s === "Instagram" ? "noopener noreferrer" : undefined}
                     className="inline-flex items-center justify-center rounded-full border border-black/10 bg-[color:var(--cream)] px-3 py-1.5 text-[11px] font-semibold text-zinc-700 transition hover:border-[color:var(--gold)]/60 hover:text-[color:var(--maroon)]"
                   >
                     {s}
