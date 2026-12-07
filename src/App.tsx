@@ -1669,12 +1669,18 @@ export function App() {
                 Social
               </p>
               <div className="mt-3 flex flex-wrap gap-2">
-                {["Instagram", "Facebook", "YouTube"].map((s) => (
+                {["Instagram", "LinkedIn", "Facebook", "YouTube"].map((s) => (
                   <a
                     key={s}
-                    href={s === "Instagram" ? "https://www.instagram.com/sambrama_eventz/" : "#"}
-                    target={s === "Instagram" ? "_blank" : undefined}
-                    rel={s === "Instagram" ? "noopener noreferrer" : undefined}
+                    href={
+                      s === "Instagram"
+                        ? "https://www.instagram.com/sambrama_eventz/"
+                        : s === "LinkedIn"
+                          ? "https://www.linkedin.com/in/sambrama-eventz-557a50454/"
+                          : "#"
+                    }
+                    target={s === "Instagram" || s === "LinkedIn" ? "_blank" : undefined}
+                    rel={s === "Instagram" || s === "LinkedIn" ? "noopener noreferrer" : undefined}
                     className="inline-flex items-center justify-center rounded-full border border-black/10 bg-[color:var(--cream)] px-3 py-1.5 text-[11px] font-semibold text-zinc-700 transition hover:border-[color:var(--gold)]/60 hover:text-[color:var(--maroon)]"
                   >
                     {s}
