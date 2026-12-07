@@ -1432,10 +1432,9 @@ export function App() {
                       Phone
                     </p>
                     <p className="mt-2 font-semibold text-zinc-900">
-                      +91 00000 00000
-                    </p>
-                    <p className="mt-1 text-[11px] text-zinc-500">
-                      Replace with your business phone before publishing.
+                      <a href="tel:+916363752792" className="hover:text-[color:var(--maroon)]">
+                        +91 6363752792
+                      </a>
                     </p>
                   </div>
                   <div className="rounded-2xl border border-black/5 bg-white p-4 shadow-sm">
