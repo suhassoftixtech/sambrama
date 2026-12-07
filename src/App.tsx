@@ -1442,8 +1442,8 @@ export function App() {
                       Email
                     </p>
                     <p className="mt-2 font-semibold text-zinc-900">
-                      <a href="mailto:sambramaevent@gmail.com" className="hover:text-[color:var(--maroon)]">
-                        sambramaevent@gmail.com
+                      <a href="mailto:Sambramaevents08@gmail.com" className="hover:text-[color:var(--maroon)]">
+                        Sambramaevents08@gmail.com
                       </a>
                     </p>
                     <p className="mt-1 text-[11px] text-zinc-500">
@@ -1701,7 +1701,7 @@ export function App() {
       </footer>
 
       <a
-        href="mailto:sambramaevent@gmail.com?subject=Event%20enquiry"
+        href="mailto:Sambramaevents08@gmail.com?subject=Event%20enquiry"
         className="fixed bottom-24 right-4 z-40 inline-flex items-center gap-2 rounded-full bg-[color:var(--maroon)] px-4 py-2 text-xs font-semibold text-white shadow-lg shadow-black/40 transition hover:scale-105 hover:bg-[#5e172d] sm:bottom-28"
         aria-label="Email SAMBRAMA"
       >
